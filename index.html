@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript exam</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<!-- game
+counter
+todo -->
+
+<!-- counter  -->
+<div class="count">
+
+    <div class="counter" data-number="300" data-speed="100"></div>
+    <div class="counter" data-number="100" data-speed="200"></div>
+    <div class="counter" data-number="50" data-speed="300"></div>
+</div>
+
+
+<!-- game  -->
+
+<div class="box">
+    <h4>Jisaun Play game?</h4>
+    <input class="boxinput" type="text" placeholder="Please your name">
+    <button class="startbtn">start game</button>
+    <div class="usererr"></div>
+
+</div>
+
+<div class="Playerone">
+    <h4>Player one <span class="name"></span></h4>
+    <input class="plyeroneinput" type="number" placeholder="give a number">
+    <button class="play"> play</button>
+    <div class="playeroneerr"></div>
+
+</div>
+<div class="Playertowe">
+    <h4>Player - 2 Names <span class="name"></span></h4>
+    <h3>Chance: <span class="chance">5</span></h3>
+    <input class="plyertowinput" type="number" placeholder="what is your number">
+    <button class="Guess">Guess</button>
+    <div class="playertowerr"></div>
+
+</div>
+<div class="gameover">
+    <h4>Player - 2 is Win</h4>
+    <button class="playagain">play again</button>
+</div>
+<div class="gameover1">
+    <h4>Player - 1 is Win</h4>
+    <button class="playagain">play again</button>
+</div>
+<div class="youlost">
+    <h4>You lost. Better luck next time. </h4>
+    <button class="playagain">play again</button>
+</div>
+
+<!-- todo  -->
+<div class="addtodo">
+
+
+<input type="text" id="todoinput" placeholder="Add todo text">
+  <button id="addtodo">ADD TODO</button>
+  <p id="eror"></p>
+  <ul id="ul"></ul>
+  <button id="close">close</button>
+  <button id="all-close">all close</button>
+</div>
+
+
+    <script src="./js/common.js" ></script>
+</body>
+</html>

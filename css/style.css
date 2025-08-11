@@ -1,0 +1,82 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #F5F5F5;
+}
+.count{
+    width: 400px;
+    margin:  0 auto;
+    padding: 100px 0;
+    display: flex;
+
+}
+.counter{
+    font-size: 40px;
+    color: blueviolet;
+    margin: 0 30px;
+}
+
+ /* game style */
+ .box, .Playerone, .Playertowe, .gameover{
+    width: 600px;
+    height: 400px;
+    margin: 0 auto;
+    background-color: aquamarine;
+    border-radius: 20px;
+}
+
+.box, .Playerone, .Playertowe, .gameover  h4{
+    text-align: center;
+    font-size: 28px;
+    padding-top: 35px;
+
+}
+.box input, .plyeroneinput, .plyertowinput{
+    width: 400px;
+    height: 50px;
+    text-align: center;
+    border-radius: 50px;
+    border: none;
+    padding: 0 20px;
+    margin-top: 20px;
+}
+button{
+    width: 200px;
+    height: 50px;
+    border: none;
+    border-radius: 20px;
+    margin-top: 20px;
+    background-color: red;
+}
+.Playerone{
+    display: none;
+}
+.Playertowe{
+    display: none;
+}
+.gameover{
+    display: none;
+}
+.youlost{
+    display: none;
+}
+.gameover1{
+    display: none;
+}
+
+/* todo  */
+
+#todoinput{
+    width: 200px;
+    height: 50px;
+    border-radius: 25px;
+    padding: 0 20px;
+}
+.addtodo {
+    width: 500px;
+    /* margin: 0 auto; */
+    margin: 50px auto 100px;
+}
